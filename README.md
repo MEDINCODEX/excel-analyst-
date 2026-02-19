@@ -1,4 +1,5 @@
 📊 Sales Data Dashboard Project
+
 📌 Description du projet
 
 Ce projet consiste à transformer des fichiers Excel bruts (ventes annuelles) en un dashboard interactif professionnel permettant de suivre les indicateurs clés de performance (KPI).
